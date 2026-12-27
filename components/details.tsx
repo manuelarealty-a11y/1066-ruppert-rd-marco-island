@@ -21,7 +21,7 @@ export function Details() {
             Refined Marco Island living, built for comfort and efficiency
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-slate-600">
-            Shows like a model. This home has been barely lived in.
+            Shows like a model. This home has been barely lived in and is offered turnkey.
             Discover 1066 Ruppert Road, a refined Marco Island residence
             offering direct Gulf access with no bridges to the Gulf, generous
             living space, modern efficiency, and the relaxed sophistication
