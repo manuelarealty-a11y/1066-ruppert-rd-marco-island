@@ -4,7 +4,7 @@ import "./globals.css";
 
 const siteUrl = "https://1066ruppertrd.com";
 const title =
-  "1066 Ruppert Rd, Marco Island, FL 34145 | $2,750,000 | 5BR Gulf-Access Home For Sale";
+  "1066 Ruppert Rd, Marco Island | $2,750,000 Gulf-Access Home";
 const description =
   "Offered at $2,750,000 (reduced from $3,100,000). Refined 5 bedroom, 3 bathroom Marco Island home with ~3,307 sqft, quick gulf access, solar power with battery backup, and a circular driveway. Offered by Manuela Schinagl, Manuela Realty International. MLS #2261311.";
 
