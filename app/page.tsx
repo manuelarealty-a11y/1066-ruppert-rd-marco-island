@@ -1,4 +1,5 @@
 import { Hero } from "@/components/hero";
+import { OpenHouseBanner } from "@/components/open-house-banner";
 import { Gallery } from "@/components/gallery";
 import { Details } from "@/components/details";
 import { Area } from "@/components/area";
@@ -10,6 +11,7 @@ import { SiteFooter } from "@/components/site-footer";
 export default function ListingPage() {
   return (
     <main>
+      <OpenHouseBanner />
       <Hero />
       <Gallery />
       <Details />
